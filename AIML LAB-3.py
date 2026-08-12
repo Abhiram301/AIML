@@ -74,7 +74,7 @@ def find_s(attributes, rows):
 
 
 def main():
-    attributes, rows = load_dataset(r"C:\Users\Priya Kumar\Prathyaksh\AI ML\AI\ML LAB\workload_data.csv")
+    attributes, rows = load_dataset(r"workload_data.csv")
 
     print("Attributes:", attributes)
     print("=" * 60)
